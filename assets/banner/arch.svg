@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="140" viewBox="450 104 150 140" preserveAspectRatio="none" role="img" aria-label="Arch Linux, btw">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#040b1f"/><stop offset=".6" stop-color="#081a45"/><stop offset="1" stop-color="#0a2d6e"/></linearGradient>
+<radialGradient id="halo" cx=".78" cy=".72" r=".55"><stop offset="0" stop-color="#3b82f6" stop-opacity=".45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="500" rx="20"/></clipPath>
+<style>text{font-family:'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}.d{animation:drift ease-in-out infinite alternate}.r{animation:sway 16s ease-in-out infinite alternate}
+.in{animation:rise .6s cubic-bezier(.16,1,.3,1) backwards}.focus{animation:focus 2.6s ease-in-out infinite}.cursor{animation:blink 1s steps(1) infinite}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(var(--dx),-14px)}}@keyframes sway{from{transform:translateX(-50px)}to{transform:translateX(50px)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}@keyframes focus{50%{stroke-opacity:.55}}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.d,.r,.in,.focus,.cursor{animation:none}}</style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="500" fill="url(#bg)"/><rect width="1200" height="500" fill="url(#halo)"/>
+<circle class="d" cx="496" cy="145" r="1.1" fill="#dbeafe" style="--dx:-4px;animation-duration:10.6s;animation-delay:-4.5s;opacity:0.27"/><g class="in" style="animation-delay:0.21s"><linearGradient id="g492_122_5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1793d1"/><stop offset="1" stop-color="#0b3a66"/></linearGradient><g transform="translate(492 122)"><rect width="72" height="72" rx="16" fill="url(#g492_122_5)"/><rect width="72" height="72" rx="16" fill="none" stroke="#fff" stroke-opacity=".1"/><g transform="scale(0.857)"><path stroke="#e6f0ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M42 18L66 66C58 60 50 57 42 57C34 57 26 60 18 66Z"/></g></g>
+<text x="528" y="226" text-anchor="middle" style="font-size:15px;fill:#9fb3d9">Arch</text></g>
+</g></svg>
